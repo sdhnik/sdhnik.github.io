@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.sdhnik.pich",
+    "sha256_cert_fingerprints": ["EF:1B:E9:69:56:B5:0B:7E:42:C1:0A:3D:6D:2B:96:C1:3A:CD:8B:51:6D:AB:CC:B4:66:94:EF:41:92:12:42:1C"]
+  }
+}]
